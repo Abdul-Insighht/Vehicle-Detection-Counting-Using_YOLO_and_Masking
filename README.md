@@ -1,87 +1,14 @@
-﻿<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vehicle%20Detection%20Counting%20Using_YOLO_and_Masking&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
-</div>
+# Vehicle Detection & Counting Using YOLO and Polygon Masking
 
-# Vehicle-Detection-Counting-Using_YOLO_and_Masking
+Traffic analytics system combining **YOLO** object detection with region-of-interest polygon masking (`app.py`, `deep.py`) to count vehicles accurately per lane and export structured counts (`counting_results.json`).
 
-Vehicle detection and counting system using YOLO with polygon masking for region-specific traffic analysis.
-
----
-
-## Project Status: âœ… COMPLETE & READY FOR DEPLOYMENT
-
-![GitHub stars](https://img.shields.io/github/stars/Abdul-Insighht/=social)
-![GitHub forks](https://img.shields.io/github/forks/Abdul-Insighht/=social)
-
----
-
-## ðŸ› ï¸ Tech Stack
-
-```
-Python, YOLO, OpenCV, NumPy, Ultralytics
-```
-
----
-
-## ðŸš€ Getting Started
-
-1. **Clone the repository**
+## Quick Start
 ```bash
 git clone https://github.com/Abdul-Insighht/Vehicle-Detection-Counting-Using_YOLO_and_Masking.git
 cd Vehicle-Detection-Counting-Using_YOLO_and_Masking
-```
-
-2. **Install dependencies**
-```bash
 pip install -r requirements.txt
+streamlit run app.py
 ```
 
-3. **Run the project**
-```bash
-python main.py
-```
-
----
-
-## â­ Quick Links
-
-â­ [Star this repo](https://github.com/Abdul-Insighht/Vehicle-Detection-Counting-Using_YOLO_and_Masking) â€¢ ðŸ› [Report Bug](https://github.com/Abdul-Insighht/Vehicle-Detection-Counting-Using_YOLO_and_Masking/issues) â€¢ ðŸ’¡ [Request Feature](https://github.com/Abdul-Insighht/Vehicle-Detection-Counting-Using_YOLO_and_Masking/issues)
-
----
-
-Made with â¤ï¸ using Python & AI Technologies â€” Demonstration by **Abdul-Insighht** - Data Science Specialist | AI Agent & Agentic AI Developer
-
----
-
-## ðŸ‘¤ Author
-
-<table>
-<tr>
-<td>
-
-**Hafiz Abdul Rehman**  
-[Abdul-Insighht](https://github.com/Abdul-Insighht) Â· he/him  
-**Data Science Specialist | AI Agent & Agentic AI Developer**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Abdul--Insighht-181717?style=flat-square&logo=github)](https://github.com/Abdul-Insighht)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
-
-</td>
-</tr>
-</table>
-
----
-
-## ðŸ“„ License
-
-This project is licensed under the **MIT License**.
-
----
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-</div>
-
-<div align="center">
-  <sub>â­ï¸ From <a href="https://github.com/Abdul-Insighht">Abdul-Insighht</a> â€” Passionate about AI, ML, and solving real-world problems</sub>
-</div>
+## Author
+**Hafiz Abdul Rehman** — [GitHub](https://github.com/Abdul-Insighht) · [LinkedIn](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
