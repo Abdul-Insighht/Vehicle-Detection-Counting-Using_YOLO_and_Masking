@@ -1,22 +1,19 @@
 # Vehicle Detection & Counting Using YOLO and Polygon Masking
 
-Lane-selective traffic counting system combining **Ultralytics YOLO** detection/tracking with **binary ROI masking (`project/data/mask.png`)** to ignore off-road clutter and log structured per-class counts (`counting_results.json`).
+Lane-selective traffic counting system combining **Ultralytics YOLO** object tracking with **binary region-of-interest (ROI) masking** to eliminate off-road false positives and export structured per-class crossing counts.
 
 ## Key Features & What Makes It Different
-- **ROI Mask Filtering (`mask.png`)**: Masks out irrelevant background lanes/sky before running YOLO inference, reducing false positives and focusing compute on target lanes.
-- **Structured Telemetry (`counting_results.json`)**: Logs timestamped `track_id`, vehicle `class`, and cumulative `total_count` (`deep.py`, `app.py`). Sample output in `counting_results.json` records `10` tracked motorcycle crossings.
+- **ROI Mask Filtering**: Applies a binary road mask before detection to exclude irrelevant background lanes and sky, improving both accuracy and inference focus.
+- **Structured Crossing Telemetry**: Logs timestamped track IDs, vehicle classes, and cumulative counts to JSON (sample output records `10` tracked motorcycle crossings).
 
 ## Project Structure
 ```
 Vehicle-Detection-Counting-Using_YOLO_and_Masking/
-├── app.py                   # VehicleCounter with YOLO + mask.png ROI filtering
-├── deep.py                  # Extended VehicleCounter with deque tracking & JSON export
+├── app.py                   # YOLO + ROI mask vehicle counter
+├── deep.py                  # Extended tracker with deque history & JSON export
 ├── counting_results.json    # Sample logged crossing events & class counts
 ├── outputs/sample_detection.png
-├── project/
-│   ├── constant/            # Paths & configuration constants
-│   ├── data/                # Sample video (4.mp4) & ROI mask (mask.png)
-│   └── notebook/            # Boundary & counter-line helper scripts
+├── project/                 # Constants, sample video, ROI mask & boundary helpers
 └── requirements.txt
 ```
 
